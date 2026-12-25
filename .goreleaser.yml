@@ -1,0 +1,42 @@
+# Release pipeline for the pulumi-resource-appwrite plugin binary.
+#
+# Publishes one archive per OS/arch named
+#   pulumi-resource-appwrite-v<version>-<os>-<arch>.tar.gz
+# containing the single pulumi-resource-appwrite binary. This is the layout
+# the Pulumi CLI expects when resolving pluginDownloadURL
+# (github://api.github.com/kingwill101/pulumi-appwrite) from the schema.
+version: 2
+
+project_name: pulumi-resource-appwrite
+
+builds:
+  - id: appwrite
+    main: ./pulumi/cmd/pulumi-resource-appwrite
+    binary: pulumi-resource-appwrite
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - darwin
+      - linux
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    ldflags:
+      - -s -w -X github.com/appwrite/terraform-provider-appwrite/pulumi/version.Version={{ .Version }}
+
+archives:
+  - id: appwrite
+    format: tar.gz
+    name_template: "pulumi-resource-appwrite-{{ .Tag }}-{{ .Os }}-{{ .Arch }}"
+    wrap_in_directory: false
+
+checksum:
+  name_template: "{{ .ProjectName }}-{{ .Version }}-checksums.txt"
+
+release:
+  github:
+    owner: kingwill101
+    name: pulumi-appwrite
+  draft: false
+  prerelease: false
