@@ -20,12 +20,6 @@ jobs:
         with:
           go-version-file: go.mod
 
-      # Published as a release asset next to the plugin archives; the Dart
-      # SDK in kingwill101/pulumi-dart downloads it from
-      # releases/download/v<version>/schema-embed.json.
-      - name: Prepare schema-embed.json asset
-        run: cp pulumi/cmd/pulumi-resource-appwrite/schema.json schema-embed.json
-
       - uses: goreleaser/goreleaser-action@v6
         with:
           distribution: goreleaser
@@ -34,7 +28,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # Published as a release asset next to the plugin archives; the Dart
+      # SDK in kingwill101/pulumi-dart downloads it from
+      # releases/download/v<version>/schema-embed.json. Done after GoReleaser
+      # so the generated copy doesn't dirty the git tree GoReleaser checks.
       - name: Upload schema-embed.json asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload "${{ github.ref_name }}" schema-embed.json --clobber
+        run: |
+          cp pulumi/cmd/pulumi-resource-appwrite/schema.json schema-embed.json
+          gh release upload "${{ github.ref_name }}" schema-embed.json --clobber
