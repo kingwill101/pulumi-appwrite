@@ -1,0 +1,72 @@
+---
+page_title: "{{.Type}}: {{.Name}}"
+subcategory: "Proxy"
+description: |-
+  {{.Description}}
+---
+
+# {{.Type}}: {{.Name}}
+
+{{.Description}}
+
+A standard project API key with `rules.read` and `rules.write` scopes is required. Configure it with the provider's `api_key` attribute or `APPWRITE_API_KEY`.
+
+{{ if .HasExample -}}
+## Example Usage
+
+{{ tffile .ExampleFile }}
+{{- end }}
+
+## Rule Types
+
+| `type` | What the domain does | Arguments |
+|---|---|---|
+| `site` | Serves a site. | `resource_id` (the site ID), optional `branch` |
+| `function` | Executes a function. | `resource_id` (the function ID), optional `branch` |
+| `api` | Serves the Appwrite API. | none |
+| `redirect` | Redirects every request to `redirect_url`. | `redirect_url`, `redirect_status_code`, `resource_id`, `redirect_resource_type` |
+| `smtp` | Executes a function for each email the domain receives. Appwrite Cloud only. | `resource_id` (the function ID), optional `branch` |
+
+Each type's arguments are checked at plan time: a missing one, or one the type does not use, fails the plan.
+
+An `smtp` rule needs a function with email triggering turned on, which `appwrite_function` does not manage; turn it on in the Console first, or Appwrite rejects the rule. Mail is delivered once the domain's MX record points at Appwrite's mail host and a TXT record at `_appwrite.<domain>` holds the project ID. Until then the rule's `status` is not `verified`. Appwrite Cloud also accepts the project's generated email domain, which is verified at once.
+
+A `redirect` rule belongs to a site or function, named by `resource_id` and `redirect_resource_type`. The rule is listed among that resource's domains in the Console, and Appwrite deletes it when the site or function is deleted. Terraform then plans to create the rule again.
+
+Appwrite cannot update a rule, so changing any argument replaces it.
+
+## Domain Verification
+
+Appwrite checks the domain's DNS records when the rule is created. If they do not point at Appwrite yet, the rule is still created, with `status` set to `unverified` and the reason in `logs`. Retry verification from the Console once DNS is in place; Terraform does not retry it.
+
+{{ .SchemaMarkdown | trimspace }}
+
+{{ if .HasImport -}}
+## Import
+
+Using `terraform import` with a project and rule ID:
+
+{{ codefile "shell" .ImportFile }}
+
+When `project_id` is configured on the provider, the rule ID alone can be used:
+
+```shell
+terraform import appwrite_proxy_rule.example d9b2824f455601ef3ff9f8147c5f186c
+```
+
+Using an import block (Terraform v1.5.0+):
+
+```hcl
+import {
+  to = appwrite_proxy_rule.example
+  id = "project-id/d9b2824f455601ef3ff9f8147c5f186c"
+}
+```
+
+On installations configured to use MD5 rule IDs, the ID is `md5(lower(domain))`. Always prefer the ID returned by the API because some Community Edition installations use generated IDs.
+{{- end }}
+
+## See Also
+
+- [appwrite_site](site.md) - Manage sites
+- [appwrite_function](function.md) - Manage functions

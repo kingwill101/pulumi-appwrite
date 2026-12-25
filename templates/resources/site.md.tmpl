@@ -1,0 +1,77 @@
+---
+page_title: "{{.Type}}: {{.Name}}"
+subcategory: "Sites"
+description: |-
+  {{.Description}}
+---
+
+# {{.Type}}: {{.Name}}
+
+{{.Description}}
+
+-> **Tip:** Supported frameworks include `nextjs`, `nuxt`, `sveltekit`, `astro`, `remix`, `analog`, `react`, `vue`, `vite`, `flutter`, and `other`. Use `other` for static sites or unsupported frameworks.
+
+{{ if .HasExample -}}
+## Example Usage
+
+{{ tffile .ExampleFile }}
+{{- end }}
+
+{{ .SchemaMarkdown | trimspace }}
+
+{{ if .HasImport -}}
+## Import
+
+Using `terraform import`:
+
+{{ codefile "shell" .ImportFile }}
+
+Using an import block (Terraform v1.5.0+):
+
+```hcl
+import {
+  to = appwrite_site.example
+  id = "your-site-id"
+}
+```
+{{- end }}
+
+## VCS Integration
+
+Connect a site to a Git repository for automatic deployments on push:
+
+```hcl
+resource "appwrite_site" "app" {
+  name          = "app"
+  framework     = "nextjs"
+  build_runtime = "node-22"
+
+  installation_id         = "your-github-installation-id"
+  provider_repository_id  = "your-repository-id"
+  provider_branch         = "main"
+  provider_root_directory = "apps/web"
+}
+```
+
+## Analytics
+
+On Appwrite Cloud, `analytics = true` injects Appwrite's analytics tracker into pages served on the site's production domains:
+
+```hcl
+resource "appwrite_site" "landing_page" {
+  name          = "landing-page"
+  framework     = "other"
+  build_runtime = "node-22"
+  analytics     = true
+}
+```
+
+Turning analytics on links the site to an analytics property named after it, creating one the first time, so the project key needs the `analytics.write` scope as well as `sites.write`. Recorded pageviews and events are billed as analytics usage. Turning it off stops the injection and keeps the property and its data, and turning it on again resumes the same property.
+
+Self-hosted Appwrite has no site analytics. There `analytics` always reads `false`, and leaving it unset or `false` sends no analytics request, so existing configurations are unaffected. Left unset on Cloud, the setting is not managed: Terraform records whatever the site has and changes nothing.
+
+## See Also
+
+- [appwrite_site_deployment](site_deployment.md) - Manage site deployments
+- [appwrite_site_variable](site_variable.md) - Manage site environment variables
+- [appwrite_webhook](webhook.md) - Manage webhooks

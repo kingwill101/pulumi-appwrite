@@ -1,0 +1,42 @@
+---
+page_title: "{{.Type}}: {{.Name}}"
+subcategory: "Functions"
+description: |-
+  {{.Description}}
+---
+
+# {{.Type}}: {{.Name}}
+
+{{.Description}}
+
+~> **NOTE:** Secret variables are write-only. Once created with `secret = true`, the value cannot be read back from the API.
+
+{{ if .HasExample -}}
+## Example Usage
+
+{{ tffile .ExampleFile }}
+{{- end }}
+
+{{ .SchemaMarkdown | trimspace }}
+
+{{ if .HasImport -}}
+## Import
+
+Import uses the format `function_id/variable_id`:
+
+{{ codefile "shell" .ImportFile }}
+
+Using an import block (Terraform v1.5.0+):
+
+```hcl
+import {
+  to = appwrite_function_variable.example
+  id = "function-id/variable-id"
+}
+```
+{{- end }}
+
+## See Also
+
+- [appwrite_function](function.md) - Manage functions
+- [appwrite_function_deployment](function_deployment.md) - Manage function deployments

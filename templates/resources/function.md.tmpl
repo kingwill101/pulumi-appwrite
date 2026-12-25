@@ -1,0 +1,57 @@
+---
+page_title: "{{.Type}}: {{.Name}}"
+subcategory: "Functions"
+description: |-
+  {{.Description}}
+---
+
+# {{.Type}}: {{.Name}}
+
+{{.Description}}
+
+{{ if .HasExample -}}
+## Example Usage
+
+{{ tffile .ExampleFile }}
+{{- end }}
+
+{{ .SchemaMarkdown | trimspace }}
+
+{{ if .HasImport -}}
+## Import
+
+Using `terraform import`:
+
+{{ codefile "shell" .ImportFile }}
+
+Using an import block (Terraform v1.5.0+):
+
+```hcl
+import {
+  to = appwrite_function.example
+  id = "your-function-id"
+}
+```
+{{- end }}
+
+## VCS Integration
+
+Connect a function to a Git repository for automatic deployments on push:
+
+```hcl
+resource "appwrite_function" "api" {
+  name    = "api"
+  runtime = "node-22"
+
+  installation_id         = "your-github-installation-id"
+  provider_repository_id  = "your-repository-id"
+  provider_branch         = "main"
+  provider_root_directory = "functions/api"
+}
+```
+
+## See Also
+
+- [appwrite_function_deployment](function_deployment.md) - Manage function deployments
+- [appwrite_function_variable](function_variable.md) - Manage function environment variables
+- [appwrite_webhook](webhook.md) - Manage webhooks

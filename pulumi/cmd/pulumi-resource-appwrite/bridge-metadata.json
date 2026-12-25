@@ -1,0 +1,1401 @@
+{
+    "auto-aliasing": {
+        "resources": {
+            "appwrite_analytics_annotation": {
+                "current": "appwrite:index/analyticsAnnotation:AnalyticsAnnotation",
+                "majorVersion": 2
+            },
+            "appwrite_analytics_property": {
+                "current": "appwrite:index/analyticsProperty:AnalyticsProperty",
+                "majorVersion": 2,
+                "fields": {
+                    "allowed_origins": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_app": {
+                "current": "appwrite:index/app:App",
+                "majorVersion": 2,
+                "fields": {
+                    "contacts": {
+                        "maxItemsOne": false
+                    },
+                    "images": {
+                        "maxItemsOne": false
+                    },
+                    "installation_scopes": {
+                        "maxItemsOne": false
+                    },
+                    "labels": {
+                        "maxItemsOne": false
+                    },
+                    "post_logout_redirect_uris": {
+                        "maxItemsOne": false
+                    },
+                    "redirect_uris": {
+                        "maxItemsOne": false
+                    },
+                    "tags": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_app_key": {
+                "current": "appwrite:index/appKey:AppKey",
+                "majorVersion": 2
+            },
+            "appwrite_app_secret": {
+                "current": "appwrite:index/appSecret:AppSecret",
+                "majorVersion": 2
+            },
+            "appwrite_auth_team": {
+                "current": "appwrite:index/authTeam:AuthTeam",
+                "majorVersion": 2,
+                "fields": {
+                    "roles": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_auth_team_installation": {
+                "current": "appwrite:index/authTeamInstallation:AuthTeamInstallation",
+                "majorVersion": 2,
+                "fields": {
+                    "scopes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_auth_team_membership": {
+                "current": "appwrite:index/authTeamMembership:AuthTeamMembership",
+                "majorVersion": 2,
+                "fields": {
+                    "roles": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_auth_user": {
+                "current": "appwrite:index/authUser:AuthUser",
+                "majorVersion": 2,
+                "fields": {
+                    "labels": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_auth_user_target": {
+                "current": "appwrite:index/authUserTarget:AuthUserTarget",
+                "majorVersion": 2
+            },
+            "appwrite_backup_policy": {
+                "current": "appwrite:index/backupPolicy:BackupPolicy",
+                "majorVersion": 2,
+                "fields": {
+                    "services": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_documentsdb": {
+                "current": "appwrite:index/documentsdb:Documentsdb",
+                "majorVersion": 2
+            },
+            "appwrite_documentsdb_collection": {
+                "current": "appwrite:index/documentsdbCollection:DocumentsdbCollection",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_documentsdb_document": {
+                "current": "appwrite:index/documentsdbDocument:DocumentsdbDocument",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_documentsdb_index": {
+                "current": "appwrite:index/documentsdbIndex:DocumentsdbIndex",
+                "majorVersion": 2,
+                "fields": {
+                    "attributes": {
+                        "maxItemsOne": false
+                    },
+                    "lengths": {
+                        "maxItemsOne": false
+                    },
+                    "orders": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_domain": {
+                "current": "appwrite:index/domain:Domain",
+                "majorVersion": 2,
+                "fields": {
+                    "appwrite_nameservers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_domain_nameservers": {
+                "current": "appwrite:index/domainNameservers:DomainNameservers",
+                "majorVersion": 2,
+                "fields": {
+                    "nameservers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_domain_nameservers_verification": {
+                "current": "appwrite:index/domainNameserversVerification:DomainNameserversVerification",
+                "majorVersion": 2
+            },
+            "appwrite_domain_record": {
+                "current": "appwrite:index/domainRecord:DomainRecord",
+                "majorVersion": 2
+            },
+            "appwrite_escalation": {
+                "current": "appwrite:index/escalation:Escalation",
+                "majorVersion": 2,
+                "fields": {
+                    "steps": {
+                        "maxItemsOne": false,
+                        "elem": {
+                            "fields": {
+                                "roles": {
+                                    "maxItemsOne": false
+                                },
+                                "user_ids": {
+                                    "maxItemsOne": false
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "appwrite_function": {
+                "current": "appwrite:index/function:Function",
+                "majorVersion": 2,
+                "fields": {
+                    "events": {
+                        "maxItemsOne": false
+                    },
+                    "execute": {
+                        "maxItemsOne": false
+                    },
+                    "scopes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_function_deployment": {
+                "current": "appwrite:index/functionDeployment:FunctionDeployment",
+                "majorVersion": 2
+            },
+            "appwrite_function_variable": {
+                "current": "appwrite:index/functionVariable:FunctionVariable",
+                "majorVersion": 2
+            },
+            "appwrite_messaging_provider": {
+                "current": "appwrite:index/messagingProvider:MessagingProvider",
+                "majorVersion": 2
+            },
+            "appwrite_messaging_subscriber": {
+                "current": "appwrite:index/messagingSubscriber:MessagingSubscriber",
+                "majorVersion": 2
+            },
+            "appwrite_messaging_topic": {
+                "current": "appwrite:index/messagingTopic:MessagingTopic",
+                "majorVersion": 2,
+                "fields": {
+                    "subscribe": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_backup_policy": {
+                "current": "appwrite:index/mongoBackupPolicy:MongoBackupPolicy",
+                "majorVersion": 2,
+                "fields": {
+                    "resources": {
+                        "maxItemsOne": false
+                    },
+                    "services": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_backup_storage": {
+                "current": "appwrite:index/mongoBackupStorage:MongoBackupStorage",
+                "majorVersion": 2
+            },
+            "appwrite_mongo_branch": {
+                "current": "appwrite:index/mongoBranch:MongoBranch",
+                "majorVersion": 2
+            },
+            "appwrite_mongo_database": {
+                "current": "appwrite:index/mongoDatabase:MongoDatabase",
+                "majorVersion": 2,
+                "fields": {
+                    "network_ip_allowlist": {
+                        "maxItemsOne": false
+                    },
+                    "sql_api_allowed_statements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_monitor": {
+                "current": "appwrite:index/monitor:Monitor",
+                "majorVersion": 2,
+                "fields": {
+                    "notify": {
+                        "maxItemsOne": false
+                    },
+                    "rules": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_backup_policy": {
+                "current": "appwrite:index/mysqlBackupPolicy:MysqlBackupPolicy",
+                "majorVersion": 2,
+                "fields": {
+                    "resources": {
+                        "maxItemsOne": false
+                    },
+                    "services": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_backup_storage": {
+                "current": "appwrite:index/mysqlBackupStorage:MysqlBackupStorage",
+                "majorVersion": 2
+            },
+            "appwrite_mysql_branch": {
+                "current": "appwrite:index/mysqlBranch:MysqlBranch",
+                "majorVersion": 2
+            },
+            "appwrite_mysql_database": {
+                "current": "appwrite:index/mysqlDatabase:MysqlDatabase",
+                "majorVersion": 2,
+                "fields": {
+                    "network_ip_allowlist": {
+                        "maxItemsOne": false
+                    },
+                    "sql_api_allowed_statements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_pooler": {
+                "current": "appwrite:index/mysqlPooler:MysqlPooler",
+                "majorVersion": 2
+            },
+            "appwrite_organization_installation": {
+                "current": "appwrite:index/organizationInstallation:OrganizationInstallation",
+                "majorVersion": 2,
+                "fields": {
+                    "scopes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_organization_membership": {
+                "current": "appwrite:index/organizationMembership:OrganizationMembership",
+                "majorVersion": 2,
+                "fields": {
+                    "roles": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_backup_policy": {
+                "current": "appwrite:index/postgresqlBackupPolicy:PostgresqlBackupPolicy",
+                "majorVersion": 2,
+                "fields": {
+                    "resources": {
+                        "maxItemsOne": false
+                    },
+                    "services": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_backup_storage": {
+                "current": "appwrite:index/postgresqlBackupStorage:PostgresqlBackupStorage",
+                "majorVersion": 2
+            },
+            "appwrite_postgresql_branch": {
+                "current": "appwrite:index/postgresqlBranch:PostgresqlBranch",
+                "majorVersion": 2
+            },
+            "appwrite_postgresql_database": {
+                "current": "appwrite:index/postgresqlDatabase:PostgresqlDatabase",
+                "majorVersion": 2,
+                "fields": {
+                    "network_ip_allowlist": {
+                        "maxItemsOne": false
+                    },
+                    "sql_api_allowed_statements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_extension": {
+                "current": "appwrite:index/postgresqlExtension:PostgresqlExtension",
+                "majorVersion": 2
+            },
+            "appwrite_postgresql_pooler": {
+                "current": "appwrite:index/postgresqlPooler:PostgresqlPooler",
+                "majorVersion": 2
+            },
+            "appwrite_project": {
+                "current": "appwrite:index/project:Project",
+                "majorVersion": 2
+            },
+            "appwrite_project_auth_methods": {
+                "current": "appwrite:index/projectAuthMethods:ProjectAuthMethods",
+                "majorVersion": 2
+            },
+            "appwrite_project_auth_policies": {
+                "current": "appwrite:index/projectAuthPolicies:ProjectAuthPolicies",
+                "majorVersion": 2
+            },
+            "appwrite_project_email_template": {
+                "current": "appwrite:index/projectEmailTemplate:ProjectEmailTemplate",
+                "majorVersion": 2
+            },
+            "appwrite_project_environment": {
+                "current": "appwrite:index/projectEnvironment:ProjectEnvironment",
+                "majorVersion": 2,
+                "fields": {
+                    "resources": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_project_key": {
+                "current": "appwrite:index/projectKey:ProjectKey",
+                "majorVersion": 2,
+                "fields": {
+                    "scopes": {
+                        "maxItemsOne": false
+                    },
+                    "sdks": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_project_labels": {
+                "current": "appwrite:index/projectLabels:ProjectLabels",
+                "majorVersion": 2,
+                "fields": {
+                    "labels": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_project_ldap": {
+                "current": "appwrite:index/projectLdap:ProjectLdap",
+                "majorVersion": 2,
+                "fields": {
+                    "hosts": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_project_mock_phone": {
+                "current": "appwrite:index/projectMockPhone:ProjectMockPhone",
+                "majorVersion": 2
+            },
+            "appwrite_project_oauth_provider": {
+                "current": "appwrite:index/projectOauthProvider:ProjectOauthProvider",
+                "majorVersion": 2,
+                "fields": {
+                    "native_client_ids": {
+                        "maxItemsOne": false
+                    },
+                    "prompt": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_project_platform": {
+                "current": "appwrite:index/projectPlatform:ProjectPlatform",
+                "majorVersion": 2
+            },
+            "appwrite_project_prefs": {
+                "current": "appwrite:index/projectPrefs:ProjectPrefs",
+                "majorVersion": 2
+            },
+            "appwrite_project_protocols": {
+                "current": "appwrite:index/projectProtocols:ProjectProtocols",
+                "majorVersion": 2
+            },
+            "appwrite_project_services": {
+                "current": "appwrite:index/projectServices:ProjectServices",
+                "majorVersion": 2
+            },
+            "appwrite_project_smtp": {
+                "current": "appwrite:index/projectSmtp:ProjectSmtp",
+                "majorVersion": 2
+            },
+            "appwrite_project_variable": {
+                "current": "appwrite:index/projectVariable:ProjectVariable",
+                "majorVersion": 2
+            },
+            "appwrite_proxy_rule": {
+                "current": "appwrite:index/proxyRule:ProxyRule",
+                "majorVersion": 2
+            },
+            "appwrite_site": {
+                "current": "appwrite:index/site:Site",
+                "majorVersion": 2
+            },
+            "appwrite_site_deployment": {
+                "current": "appwrite:index/siteDeployment:SiteDeployment",
+                "majorVersion": 2
+            },
+            "appwrite_site_variable": {
+                "current": "appwrite:index/siteVariable:SiteVariable",
+                "majorVersion": 2
+            },
+            "appwrite_storage_bucket": {
+                "current": "appwrite:index/storageBucket:StorageBucket",
+                "majorVersion": 2,
+                "fields": {
+                    "allowed_file_extensions": {
+                        "maxItemsOne": false
+                    },
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_storage_file": {
+                "current": "appwrite:index/storageFile:StorageFile",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_storage_file_token": {
+                "current": "appwrite:index/storageFileToken:StorageFileToken",
+                "majorVersion": 2
+            },
+            "appwrite_tablesdb": {
+                "current": "appwrite:index/tablesdb:Tablesdb",
+                "majorVersion": 2
+            },
+            "appwrite_tablesdb_column": {
+                "current": "appwrite:index/tablesdbColumn:TablesdbColumn",
+                "majorVersion": 2,
+                "fields": {
+                    "elements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_tablesdb_index": {
+                "current": "appwrite:index/tablesdbIndex:TablesdbIndex",
+                "majorVersion": 2,
+                "fields": {
+                    "columns": {
+                        "maxItemsOne": false
+                    },
+                    "orders": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_tablesdb_row": {
+                "current": "appwrite:index/tablesdbRow:TablesdbRow",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_tablesdb_table": {
+                "current": "appwrite:index/tablesdbTable:TablesdbTable",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_vectorsdb": {
+                "current": "appwrite:index/vectorsdb:Vectorsdb",
+                "majorVersion": 2
+            },
+            "appwrite_vectorsdb_collection": {
+                "current": "appwrite:index/vectorsdbCollection:VectorsdbCollection",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_vectorsdb_document": {
+                "current": "appwrite:index/vectorsdbDocument:VectorsdbDocument",
+                "majorVersion": 2,
+                "fields": {
+                    "permissions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_vectorsdb_index": {
+                "current": "appwrite:index/vectorsdbIndex:VectorsdbIndex",
+                "majorVersion": 2,
+                "fields": {
+                    "attributes": {
+                        "maxItemsOne": false
+                    },
+                    "lengths": {
+                        "maxItemsOne": false
+                    },
+                    "orders": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_waf_rule": {
+                "current": "appwrite:index/wafRule:WafRule",
+                "majorVersion": 2,
+                "fields": {
+                    "conditions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_webhook": {
+                "current": "appwrite:index/webhook:Webhook",
+                "majorVersion": 2,
+                "fields": {
+                    "events": {
+                        "maxItemsOne": false
+                    }
+                }
+            }
+        },
+        "datasources": {
+            "appwrite_analytics_property": {
+                "current": "appwrite:index/getAnalyticsProperty:getAnalyticsProperty",
+                "majorVersion": 2,
+                "fields": {
+                    "allowed_origins": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_auth_team": {
+                "current": "appwrite:index/getAuthTeam:getAuthTeam",
+                "majorVersion": 2
+            },
+            "appwrite_auth_user": {
+                "current": "appwrite:index/getAuthUser:getAuthUser",
+                "majorVersion": 2,
+                "fields": {
+                    "labels": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_documentsdb": {
+                "current": "appwrite:index/getDocumentsdb:getDocumentsdb",
+                "majorVersion": 2
+            },
+            "appwrite_documentsdb_specifications": {
+                "current": "appwrite:index/getDocumentsdbSpecifications:getDocumentsdbSpecifications",
+                "majorVersion": 2,
+                "fields": {
+                    "specifications": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_domain": {
+                "current": "appwrite:index/getDomain:getDomain",
+                "majorVersion": 2,
+                "fields": {
+                    "appwrite_nameservers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_escalation": {
+                "current": "appwrite:index/getEscalation:getEscalation",
+                "majorVersion": 2,
+                "fields": {
+                    "steps": {
+                        "maxItemsOne": false,
+                        "elem": {
+                            "fields": {
+                                "roles": {
+                                    "maxItemsOne": false
+                                },
+                                "user_ids": {
+                                    "maxItemsOne": false
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "appwrite_function": {
+                "current": "appwrite:index/getFunction:getFunction",
+                "majorVersion": 2,
+                "fields": {
+                    "events": {
+                        "maxItemsOne": false
+                    },
+                    "execute": {
+                        "maxItemsOne": false
+                    },
+                    "scopes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_messaging_topic": {
+                "current": "appwrite:index/getMessagingTopic:getMessagingTopic",
+                "majorVersion": 2,
+                "fields": {
+                    "subscribe": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_backups": {
+                "current": "appwrite:index/getMongoBackups:getMongoBackups",
+                "majorVersion": 2,
+                "fields": {
+                    "backups": {
+                        "maxItemsOne": false
+                    },
+                    "queries": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_database": {
+                "current": "appwrite:index/getMongoDatabase:getMongoDatabase",
+                "majorVersion": 2,
+                "fields": {
+                    "network_ip_allowlist": {
+                        "maxItemsOne": false
+                    },
+                    "sql_api_allowed_statements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_database_status": {
+                "current": "appwrite:index/getMongoDatabaseStatus:getMongoDatabaseStatus",
+                "majorVersion": 2,
+                "fields": {
+                    "replicas": {
+                        "maxItemsOne": false
+                    },
+                    "volumes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_databases": {
+                "current": "appwrite:index/getMongoDatabases:getMongoDatabases",
+                "majorVersion": 2,
+                "fields": {
+                    "databases": {
+                        "maxItemsOne": false
+                    },
+                    "queries": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mongo_specifications": {
+                "current": "appwrite:index/getMongoSpecifications:getMongoSpecifications",
+                "majorVersion": 2,
+                "fields": {
+                    "specifications": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_monitor": {
+                "current": "appwrite:index/getMonitor:getMonitor",
+                "majorVersion": 2,
+                "fields": {
+                    "notify": {
+                        "maxItemsOne": false
+                    },
+                    "rules": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_backups": {
+                "current": "appwrite:index/getMysqlBackups:getMysqlBackups",
+                "majorVersion": 2,
+                "fields": {
+                    "backups": {
+                        "maxItemsOne": false
+                    },
+                    "queries": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_database": {
+                "current": "appwrite:index/getMysqlDatabase:getMysqlDatabase",
+                "majorVersion": 2,
+                "fields": {
+                    "network_ip_allowlist": {
+                        "maxItemsOne": false
+                    },
+                    "sql_api_allowed_statements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_database_status": {
+                "current": "appwrite:index/getMysqlDatabaseStatus:getMysqlDatabaseStatus",
+                "majorVersion": 2,
+                "fields": {
+                    "replicas": {
+                        "maxItemsOne": false
+                    },
+                    "volumes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_databases": {
+                "current": "appwrite:index/getMysqlDatabases:getMysqlDatabases",
+                "majorVersion": 2,
+                "fields": {
+                    "databases": {
+                        "maxItemsOne": false
+                    },
+                    "queries": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_mysql_specifications": {
+                "current": "appwrite:index/getMysqlSpecifications:getMysqlSpecifications",
+                "majorVersion": 2,
+                "fields": {
+                    "specifications": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_backups": {
+                "current": "appwrite:index/getPostgresqlBackups:getPostgresqlBackups",
+                "majorVersion": 2,
+                "fields": {
+                    "backups": {
+                        "maxItemsOne": false
+                    },
+                    "queries": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_database": {
+                "current": "appwrite:index/getPostgresqlDatabase:getPostgresqlDatabase",
+                "majorVersion": 2,
+                "fields": {
+                    "network_ip_allowlist": {
+                        "maxItemsOne": false
+                    },
+                    "sql_api_allowed_statements": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_database_status": {
+                "current": "appwrite:index/getPostgresqlDatabaseStatus:getPostgresqlDatabaseStatus",
+                "majorVersion": 2,
+                "fields": {
+                    "replicas": {
+                        "maxItemsOne": false
+                    },
+                    "volumes": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_databases": {
+                "current": "appwrite:index/getPostgresqlDatabases:getPostgresqlDatabases",
+                "majorVersion": 2,
+                "fields": {
+                    "databases": {
+                        "maxItemsOne": false
+                    },
+                    "queries": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_extensions": {
+                "current": "appwrite:index/getPostgresqlExtensions:getPostgresqlExtensions",
+                "majorVersion": 2,
+                "fields": {
+                    "available": {
+                        "maxItemsOne": false
+                    },
+                    "installed": {
+                        "maxItemsOne": false
+                    },
+                    "metadata": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_postgresql_specifications": {
+                "current": "appwrite:index/getPostgresqlSpecifications:getPostgresqlSpecifications",
+                "majorVersion": 2,
+                "fields": {
+                    "specifications": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_project": {
+                "current": "appwrite:index/getProject:getProject",
+                "majorVersion": 2
+            },
+            "appwrite_proxy_rule": {
+                "current": "appwrite:index/getProxyRule:getProxyRule",
+                "majorVersion": 2
+            },
+            "appwrite_site": {
+                "current": "appwrite:index/getSite:getSite",
+                "majorVersion": 2
+            },
+            "appwrite_storage_bucket": {
+                "current": "appwrite:index/getStorageBucket:getStorageBucket",
+                "majorVersion": 2,
+                "fields": {
+                    "allowed_file_extensions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_tablesdb": {
+                "current": "appwrite:index/getTablesdb:getTablesdb",
+                "majorVersion": 2
+            },
+            "appwrite_vectorsdb": {
+                "current": "appwrite:index/getVectorsdb:getVectorsdb",
+                "majorVersion": 2
+            },
+            "appwrite_vectorsdb_specifications": {
+                "current": "appwrite:index/getVectorsdbSpecifications:getVectorsdbSpecifications",
+                "majorVersion": 2,
+                "fields": {
+                    "specifications": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_waf_rule": {
+                "current": "appwrite:index/getWafRule:getWafRule",
+                "majorVersion": 2,
+                "fields": {
+                    "conditions": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "appwrite_webhook": {
+                "current": "appwrite:index/getWebhook:getWebhook",
+                "majorVersion": 2,
+                "fields": {
+                    "events": {
+                        "maxItemsOne": false
+                    }
+                }
+            }
+        }
+    },
+    "auto-settings": {},
+    "default-resource-schema-fixups": {
+        "resources": {
+            "appwrite_analytics_annotation": {
+                "fields": {
+                    "id": {
+                        "name": "analyticsAnnotationId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "analyticsAnnotationId"
+                }
+            },
+            "appwrite_analytics_property": {
+                "fields": {
+                    "id": {
+                        "name": "analyticsPropertyId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "analyticsPropertyId"
+                }
+            },
+            "appwrite_app": {
+                "fields": {
+                    "id": {
+                        "name": "appId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "appId"
+                }
+            },
+            "appwrite_app_key": {},
+            "appwrite_app_secret": {},
+            "appwrite_auth_team": {
+                "fields": {
+                    "id": {
+                        "name": "authTeamId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "authTeamId"
+                }
+            },
+            "appwrite_auth_team_installation": {},
+            "appwrite_auth_team_membership": {},
+            "appwrite_auth_user": {
+                "fields": {
+                    "id": {
+                        "name": "authUserId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "authUserId"
+                }
+            },
+            "appwrite_auth_user_target": {
+                "fields": {
+                    "id": {
+                        "name": "authUserTargetId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "authUserTargetId"
+                }
+            },
+            "appwrite_backup_policy": {
+                "fields": {
+                    "id": {
+                        "name": "backupPolicyId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "backupPolicyId"
+                }
+            },
+            "appwrite_documentsdb": {
+                "fields": {
+                    "id": {
+                        "name": "documentsdbId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "documentsdbId"
+                }
+            },
+            "appwrite_documentsdb_collection": {
+                "fields": {
+                    "id": {
+                        "name": "documentsdbCollectionId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "documentsdbCollectionId"
+                }
+            },
+            "appwrite_documentsdb_document": {
+                "fields": {
+                    "id": {
+                        "name": "documentsdbDocumentId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "documentsdbDocumentId"
+                }
+            },
+            "appwrite_documentsdb_index": {},
+            "appwrite_domain": {},
+            "appwrite_domain_nameservers": {},
+            "appwrite_domain_nameservers_verification": {},
+            "appwrite_domain_record": {},
+            "appwrite_escalation": {
+                "fields": {
+                    "id": {
+                        "name": "escalationId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "escalationId"
+                }
+            },
+            "appwrite_function": {
+                "fields": {
+                    "id": {
+                        "name": "functionId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "functionId"
+                }
+            },
+            "appwrite_function_deployment": {},
+            "appwrite_function_variable": {},
+            "appwrite_messaging_provider": {
+                "fields": {
+                    "id": {
+                        "name": "messagingProviderId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "messagingProviderId"
+                }
+            },
+            "appwrite_messaging_subscriber": {
+                "fields": {
+                    "id": {
+                        "name": "messagingSubscriberId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "messagingSubscriberId"
+                }
+            },
+            "appwrite_messaging_topic": {
+                "fields": {
+                    "id": {
+                        "name": "messagingTopicId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "messagingTopicId"
+                }
+            },
+            "appwrite_mongo_backup_policy": {
+                "fields": {
+                    "id": {
+                        "name": "mongoBackupPolicyId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "mongoBackupPolicyId"
+                }
+            },
+            "appwrite_mongo_backup_storage": {},
+            "appwrite_mongo_branch": {},
+            "appwrite_mongo_database": {
+                "fields": {
+                    "id": {
+                        "name": "mongoDatabaseId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "mongoDatabaseId"
+                }
+            },
+            "appwrite_monitor": {
+                "fields": {
+                    "id": {
+                        "name": "monitorId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "monitorId"
+                }
+            },
+            "appwrite_mysql_backup_policy": {
+                "fields": {
+                    "id": {
+                        "name": "mysqlBackupPolicyId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "mysqlBackupPolicyId"
+                }
+            },
+            "appwrite_mysql_backup_storage": {},
+            "appwrite_mysql_branch": {},
+            "appwrite_mysql_database": {
+                "fields": {
+                    "id": {
+                        "name": "mysqlDatabaseId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "mysqlDatabaseId"
+                }
+            },
+            "appwrite_mysql_pooler": {},
+            "appwrite_organization_installation": {},
+            "appwrite_organization_membership": {},
+            "appwrite_postgresql_backup_policy": {
+                "fields": {
+                    "id": {
+                        "name": "postgresqlBackupPolicyId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "postgresqlBackupPolicyId"
+                }
+            },
+            "appwrite_postgresql_backup_storage": {},
+            "appwrite_postgresql_branch": {},
+            "appwrite_postgresql_database": {
+                "fields": {
+                    "id": {
+                        "name": "postgresqlDatabaseId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "postgresqlDatabaseId"
+                }
+            },
+            "appwrite_postgresql_extension": {},
+            "appwrite_postgresql_pooler": {},
+            "appwrite_project": {
+                "fields": {
+                    "id": {
+                        "name": "projectId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "projectId"
+                }
+            },
+            "appwrite_project_auth_methods": {},
+            "appwrite_project_auth_policies": {},
+            "appwrite_project_email_template": {},
+            "appwrite_project_environment": {
+                "fields": {
+                    "id": {
+                        "name": "projectEnvironmentId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "projectEnvironmentId"
+                }
+            },
+            "appwrite_project_key": {
+                "fields": {
+                    "id": {
+                        "name": "projectKeyId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "projectKeyId"
+                }
+            },
+            "appwrite_project_labels": {},
+            "appwrite_project_ldap": {},
+            "appwrite_project_mock_phone": {},
+            "appwrite_project_oauth_provider": {},
+            "appwrite_project_platform": {
+                "fields": {
+                    "id": {
+                        "name": "projectPlatformId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "projectPlatformId"
+                }
+            },
+            "appwrite_project_prefs": {},
+            "appwrite_project_protocols": {},
+            "appwrite_project_services": {},
+            "appwrite_project_smtp": {},
+            "appwrite_project_variable": {},
+            "appwrite_proxy_rule": {},
+            "appwrite_site": {
+                "fields": {
+                    "id": {
+                        "name": "siteId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "siteId"
+                }
+            },
+            "appwrite_site_deployment": {},
+            "appwrite_site_variable": {},
+            "appwrite_storage_bucket": {
+                "fields": {
+                    "id": {
+                        "name": "storageBucketId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "storageBucketId"
+                }
+            },
+            "appwrite_storage_file": {
+                "fields": {
+                    "id": {
+                        "name": "storageFileId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "storageFileId"
+                }
+            },
+            "appwrite_storage_file_token": {},
+            "appwrite_tablesdb": {
+                "fields": {
+                    "id": {
+                        "name": "tablesdbId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "tablesdbId"
+                }
+            },
+            "appwrite_tablesdb_column": {
+                "computeID": {
+                    "kind": "missing"
+                }
+            },
+            "appwrite_tablesdb_index": {
+                "computeID": {
+                    "kind": "missing"
+                }
+            },
+            "appwrite_tablesdb_row": {
+                "fields": {
+                    "id": {
+                        "name": "tablesdbRowId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "tablesdbRowId"
+                }
+            },
+            "appwrite_tablesdb_table": {
+                "fields": {
+                    "id": {
+                        "name": "tablesdbTableId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "tablesdbTableId"
+                }
+            },
+            "appwrite_vectorsdb": {
+                "fields": {
+                    "id": {
+                        "name": "vectorsdbId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "vectorsdbId"
+                }
+            },
+            "appwrite_vectorsdb_collection": {
+                "fields": {
+                    "id": {
+                        "name": "vectorsdbCollectionId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "vectorsdbCollectionId"
+                }
+            },
+            "appwrite_vectorsdb_document": {
+                "fields": {
+                    "id": {
+                        "name": "vectorsdbDocumentId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "vectorsdbDocumentId"
+                }
+            },
+            "appwrite_vectorsdb_index": {},
+            "appwrite_waf_rule": {
+                "fields": {
+                    "id": {
+                        "name": "wafRuleId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "wafRuleId"
+                }
+            },
+            "appwrite_webhook": {
+                "fields": {
+                    "id": {
+                        "name": "webhookId"
+                    }
+                },
+                "computeID": {
+                    "kind": "delegate",
+                    "field": "webhookId"
+                }
+            }
+        }
+    }
+}
