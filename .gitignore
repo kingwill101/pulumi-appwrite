@@ -37,6 +37,9 @@ terraform-provider-appwrite
 # GoReleaser build output
 dist/
 
+# Local build output (make build_provider / make tfgen)
+bin/
+
 # Claude Code
 .claude/
 
