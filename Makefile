@@ -14,7 +14,6 @@ tfgen:
 
 schema: tfgen
 	./bin/pulumi-tfgen-appwrite schema --out pulumi/cmd/pulumi-resource-appwrite
-	cp pulumi/cmd/pulumi-resource-appwrite/schema.json pulumi/cmd/pulumi-resource-appwrite/schema-embed.json
 	rm -f pulumi/cmd/pulumi-resource-appwrite/Pulumi.yaml
 
 build_provider:

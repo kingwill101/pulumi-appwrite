@@ -1,1 +1,0 @@
-terraform import appwrite_domain_nameservers.example organization-id/5ababd603b22780302dd8d83498e5172

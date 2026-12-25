@@ -1,1 +1,0 @@
-terraform import appwrite_organization_membership.jane organization-id/membership-id

@@ -9,7 +9,7 @@ import (
 	"github.com/appwrite/terraform-provider-appwrite/pulumi"
 )
 
-//go:embed schema-embed.json
+//go:embed schema.json
 var schema []byte
 
 func main() {
