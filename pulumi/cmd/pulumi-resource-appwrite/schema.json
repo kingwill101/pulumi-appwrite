@@ -17960,6 +17960,9 @@
                     "id": {
                         "type": "string"
                     },
+                    "previewDomain": {
+                        "type": "string"
+                    },
                     "projectId": {
                         "type": "string"
                     },
@@ -17974,6 +17977,7 @@
                     "deploymentId",
                     "domain",
                     "id",
+                    "previewDomain",
                     "projectId",
                     "siteId",
                     "status"
