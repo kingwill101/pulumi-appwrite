@@ -891,6 +891,10 @@
                 "current": "appwrite:index/getSite:getSite",
                 "majorVersion": 2
             },
+            "appwrite_site_domain": {
+                "current": "appwrite:index/getSiteDomain:getSiteDomain",
+                "majorVersion": 2
+            },
             "appwrite_storage_bucket": {
                 "current": "appwrite:index/getStorageBucket:getStorageBucket",
                 "majorVersion": 2,
